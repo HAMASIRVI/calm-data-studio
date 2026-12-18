@@ -54,9 +54,9 @@ const Navbar = () => {
             <ThemeToggle />
             <Button variant="hero" size="sm" asChild>
               <a
-                href="mailto:ganeshsirvi600@gmail.com?subject=CV%20request%20for%20Ganesh%20Sirvi"
+                href="/Ganesh_Sirvi_CV.pdf" download
               >
-                Request CV
+                Download CV
               </a>
             </Button>
           </div>
@@ -89,9 +89,9 @@ const Navbar = () => {
                 <ThemeToggle />
                 <Button variant="hero" size="sm" className="flex-1" asChild>
                   <a
-                    href="mailto:ganeshsirvi600@gmail.com?subject=CV%20request%20for%20Ganesh%20Sirvi"
+                    href="/Ganesh_Sirvi_CV.pdf" download
                   >
-                    Request CV
+                    Download CV
                   </a>
                 </Button>
               </div>
