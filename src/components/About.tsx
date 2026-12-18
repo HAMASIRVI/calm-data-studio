@@ -67,15 +67,8 @@ const About = () => {
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                   I graduated from Swami Vivekananda Institute of Technology, Hyderabad, with a B.Tech in Computer Science and Engineering and a specialization in IoT (2022–2026).
                 </p>
-                <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  My customer analytics project started with a question. Which regular customers had stopped buying recently? I grouped customers by when they last ordered, how often they bought and how much they spent. That made it easier to see who might respond to a follow-up offer.
-                </p>
-                <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  <strong>Certifications and training</strong><br />
-                  SQL (Basic) · HackerRank<br />
-                  GenAI-Powered Data Analytics Job Simulation · Tata via Forage<br />
-                  Python Bootcamp · LetsUpgrade<br />
-                  Artificial Intelligence Fundamentals · IBM SkillsBuild
+                <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
+                  Which regular customers had stopped buying recently? That question shaped my customer analytics project. I grouped customers by when they last ordered, how often they bought and how much they spent. That made it easier to see who might respond to a follow-up offer.
                 </p>
               </div>
 

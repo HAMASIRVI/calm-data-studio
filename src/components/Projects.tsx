@@ -19,18 +19,18 @@ const Projects = () => {
       live: 'https://rfm-analysis-dashboard-live.netlify.app/',
     },
     {
-      title: 'Bank Loan Eligibility Prediction',
+      title: 'Personal Loan Offer Acceptance',
       description:
-        'For my B.Tech project, I built a classification model that used applicant income, credit utilization and other financial and demographic data to predict loan eligibility.',
+        'I compared four models on 5,000 customer records to predict who would accept a personal loan offer. On 1,000 test records, XGBoost identified 92 of the 96 customers who accepted.',
       details: [
-        'Classified applications into two groups, eligible and ineligible.',
-        'Designed the prediction to support a lending review, with the final decision left to the reviewer.',
+        'Only 9.6% of customers accepted the offer, so I compared precision and recall alongside accuracy.',
+        'Try a fictional profile to see how the response score changes.',
       ],
-      tags: ['Academic Project', 'Machine Learning', 'Classification'],
+      tags: ['B.Tech Project', 'Python', 'Streamlit', 'XGBoost'],
       icon: TrendingUp,
       color: 'accent',
-      github: '',
-      live: '',
+      github: 'https://github.com/HAMASIRVI/calm-data-studio/tree/main/public/loan',
+      live: '/loan/',
     },
   ];
 
@@ -46,7 +46,7 @@ const Projects = () => {
             </h2>
             <div className="w-12 sm:w-16 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full" />
             <p className="text-sm sm:text-base text-muted-foreground mt-3 sm:mt-4 max-w-2xl mx-auto px-4">
-              Two projects exploring customer behavior and lending decisions.
+              How customers shop and how they respond to bank offers.
             </p>
           </div>
 
@@ -79,16 +79,16 @@ const Projects = () => {
                     </div>
                     <div
                       className={`flex gap-1.5 sm:gap-2 transition-opacity duration-300 ${
-                        isHovered ? 'opacity-100' : 'opacity-100 sm:opacity-0'
+                        isHovered ? 'opacity-100' : 'opacity-80 focus-within:opacity-100'
                       }`}
                     >
                       {project.github && (
                         <a
                           href={project.github}
-                          aria-label="View customer segmentation code on GitHub"
+                          aria-label={`View ${project.title} code on GitHub`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="p-2 sm:p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"
+                          className="inline-flex items-center gap-1 p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"
                         >
                           <Github size={16} className="text-muted-foreground sm:w-[18px] sm:h-[18px]" />
                         </a>
@@ -96,11 +96,12 @@ const Projects = () => {
                       {project.live && (
                         <a
                           href={project.live}
-                          aria-label="Open the customer segmentation dashboard"
+                          aria-label={`Open ${project.title} demo`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="p-2 sm:p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"
+                          className="inline-flex items-center gap-1 p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"
                         >
+                          <span className="text-xs font-semibold text-primary">Live demo</span>
                           <ExternalLink size={16} className="text-muted-foreground sm:w-[18px] sm:h-[18px]" />
                         </a>
                       )}

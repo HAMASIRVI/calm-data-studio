@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan offer analysis · Streamlit</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.75.0/build/stlite.css">
+<style>body{margin:0;font:15px system-ui;background:#101927;color:#f4f6fa}header.top{padding:12px 4vw;background:#101927;display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap}header.top a{color:#8ce9db}#root{height:calc(100dvh - 52px)}</style>
+</head><body>
+<header class="top"><a href="./">← Quick demo</a><span id="status">Starting Streamlit in your browser…</span></header>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.75.0/build/stlite.js"></script>
+<script>
+const statusText=document.querySelector('#status');
+async function launch(){
+ const files={};
+ for(const path of ['bank_loan_streamlit.py','model.json']){
+  const response=await fetch(path);
+  if(!response.ok) throw Error(path);
+  files[path]=await response.text();
+ }
+ await stlite.mount({entrypoint:'bank_loan_streamlit.py',files},document.getElementById('root'));
+ statusText.textContent='Streamlit · Python runs locally';
+}
+launch().catch(()=>statusText.textContent='Could not load Python. Use the quick demo.');
+</script></body></html>
