@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 sm:px-6">
         <div className="flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
           <div className="text-xs sm:text-sm text-muted-foreground text-center md:text-left">
-            © {currentYear} DataAnalyst. Crafted with care.
+            © {currentYear} Ganesh Sirvi.
           </div>
           <nav className="flex gap-4 sm:gap-6">
             <a

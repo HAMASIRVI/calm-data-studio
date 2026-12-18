@@ -5,7 +5,7 @@ const Hero = () => {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/HAMASIRVI', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/ganesh-sirvi/', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:Ganeshsirvi600@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:ganeshsirvi600@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -25,7 +25,7 @@ const Hero = () => {
           <div className="text-center lg:text-left">
             <div className="animate-fade-up" style={{ animationDelay: '0.1s', opacity: 0 }}>
               <span className="inline-block px-3 sm:px-4 py-1.5 rounded-full border border-primary/30 text-primary text-xs sm:text-sm font-medium mb-6 sm:mb-8">
-                Available for Hire
+                Open to Data Analyst Roles
               </span>
             </div>
 
@@ -41,8 +41,7 @@ const Hero = () => {
               className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 sm:mb-10 max-w-lg mx-auto lg:mx-0 leading-relaxed animate-fade-up"
               style={{ animationDelay: '0.3s', opacity: 0 }}
             >
-              I help businesses make data-driven decisions through comprehensive analysis,
-              stunning visualizations, and clear storytelling.
+              I’m a 2026 B.Tech graduate based in Hyderabad. I use SQL, Python, Excel and Power BI to clean data, explore buying patterns and build reports.
             </p>
 
             <div className="animate-fade-up flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4 sm:gap-6" style={{ animationDelay: '0.4s', opacity: 0 }}>
@@ -102,24 +101,24 @@ const Hero = () => {
                   <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
                     <BarChart3 size={16} className="text-primary" />
                   </div>
-                  <span className="text-sm text-foreground">Dashboarding (Power BI)</span>
+                  <span className="text-sm text-foreground">Power BI Dashboards</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
                     <PieChart size={16} className="text-primary" />
                   </div>
-                  <span className="text-sm text-foreground">SQL Querying</span>
+                  <span className="text-sm text-foreground">SQL Queries</span>
                 </div>
               </div>
             </div>
 
             {/* Traffic Overview Card */}
-            {/* What I'm Exploring Card */}
+            {/* Roles I’m Seeking Card */}
             <div className="bg-card rounded-2xl p-6 shadow-soft border border-border">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-2">
                   <Lightbulb size={16} className="text-primary" />
-                  <span className="text-sm font-medium text-foreground">What I'm Exploring</span>
+                  <span className="text-sm font-medium text-foreground">Roles I’m Seeking</span>
                 </div>
               </div>
 
@@ -128,19 +127,19 @@ const Hero = () => {
                   <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
                     <Target size={16} className="text-accent" />
                   </div>
-                  <span className="text-sm text-foreground">Customer Analytics</span>
+                  <span className="text-sm text-foreground">Data Analyst</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
                     <TrendingUp size={16} className="text-accent" />
                   </div>
-                  <span className="text-sm text-foreground">Marketing Analytics</span>
+                  <span className="text-sm text-foreground">Business Intelligence Analyst</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
                     <Brain size={16} className="text-accent" />
                   </div>
-                  <span className="text-sm text-foreground">Predictive Modeling</span>
+                  <span className="text-sm text-foreground">Reporting Analyst</span>
                 </div>
               </div>
             </div>

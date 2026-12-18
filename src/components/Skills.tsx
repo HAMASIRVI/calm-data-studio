@@ -1,40 +1,13 @@
 const Skills = () => {
   const skills = [
-    {
-      name: 'Python',
-      isHighlighted: true,
-      subSkills: ['Pandas', 'Scikit-learn', 'Matplotlib', 'Numpy'],
-    },
-    {
-      name: 'SQL',
-      subSkills: [],
-    },
-    {
-      name: 'MS Excel',
-      subSkills: [],
-    },
-    {
-      name: 'Power BI',
-      subSkills: [],
-    },
-    {
-      name: 'EDA',
-      subtitle: 'Exploratory Data Analysis',
-      subSkills: [],
-    },
-    {
-      name: 'ETL',
-      subtitle: 'Extract Transform Load',
-      subSkills: [],
-    },
-    {
-      name: 'HTML',
-      subSkills: [],
-    },
-    {
-      name: 'CSS',
-      subSkills: [],
-    },
+    { name: 'Python', isHighlighted: true, subSkills: ['Pandas', 'NumPy'] },
+    { name: 'SQL', subtitle: 'Querying and analyzing data' },
+    { name: 'Microsoft Excel', subtitle: 'Data cleaning and reporting' },
+    { name: 'Power BI', subtitle: 'Dashboards and data visualization' },
+    { name: 'Data Analysis', subtitle: 'Exploratory analysis and RFM segmentation' },
+    { name: 'Jupyter Notebook', subtitle: 'Data preparation and validation' },
+    { name: 'Generative AI', subtitle: 'Prompt engineering' },
+    { name: 'Git & GitHub', subtitle: 'Version control' },
   ];
 
   return (

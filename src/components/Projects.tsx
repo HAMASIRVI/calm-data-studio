@@ -1,52 +1,33 @@
 import { useState } from 'react';
-import { ExternalLink, Github, BarChart3, TrendingUp, PieChart, LineChart } from 'lucide-react';
+import { ExternalLink, Github, BarChart3, TrendingUp } from 'lucide-react';
 
 const Projects = () => {
   const projects = [
     {
       title: 'Customer Segmentation & Sales Analytics Dashboard',
       description:
-        'Created a BI dashboard for customer segmentation and sales insights using Power BI, Python, and SQL. Analyzed 10,000+ transactions with RFM analysis to reveal actionable customer segments and trends.',
+        'I grouped 4,338 customers by purchase history. The largest group, “Needs Attention,” included 1,427 frequent buyers who hadn’t ordered recently.',
       details: [
-        'Built an interactive Business Intelligence dashboard using Power BI, analyzing 10,000+ customer transactions to identify purchasing patterns and segment customers into 5 distinct groups based on RFM analysis.',
-        'Utilized Python (Pandas, NumPy) for data preprocessing and SQL for database queries, improving data retrieval efficiency by 35%.',
-        'Generated visualizations that enabled stakeholders to make data-driven decisions, potentially increasing targeted marketing ROI.',
+        'Removed returns and records with missing customer IDs.',
+        'Scored customers by recency, frequency and total spend (RFM).',
+        'Recommended a win-back offer for the “Needs Attention” group.',
       ],
-      tags: ['Python', 'Power BI', 'SQL'],
+      tags: ['Python', 'Pandas', 'Plotly', 'RFM'],
       icon: BarChart3,
       color: 'primary',
       github: 'https://github.com/HAMASIRVI/Customer-Segmentation-Analysis',
       live: 'https://rfm-analysis-dashboard-live.netlify.app/',
     },
     {
-      title: 'Financial Risk Modeling',
+      title: 'Bank Loan Eligibility Prediction',
       description:
-        'Predictive models for credit risk assessment using machine learning algorithms and statistical analysis.',
-      details: [],
-      tags: ['R', 'Python', 'scikit-learn'],
+        'For my B.Tech project, I built a classification model that used applicant income, credit utilization and other financial and demographic data to predict loan eligibility.',
+      details: [
+        'Classified applications into two groups, eligible and ineligible.',
+        'Designed the prediction to support a lending review, with the final decision left to the reviewer.',
+      ],
+      tags: ['Academic Project', 'Machine Learning', 'Classification'],
       icon: TrendingUp,
-      color: 'accent',
-      github: '',
-      live: '',
-    },
-    {
-      title: 'Marketing Campaign Analysis',
-      description:
-        'A/B testing framework and ROI analysis for multi-channel marketing campaigns across digital platforms.',
-      details: [],
-      tags: ['Python', 'Power BI', 'Excel'],
-      icon: PieChart,
-      color: 'primary',
-      github: '',
-      live: '',
-    },
-    {
-      title: 'Supply Chain Optimization',
-      description:
-        'Real-time monitoring dashboard for supply chain metrics with demand forecasting capabilities.',
-      details: [],
-      tags: ['SQL', 'Tableau', 'Python'],
-      icon: LineChart,
       color: 'accent',
       github: '',
       live: '',
@@ -65,7 +46,7 @@ const Projects = () => {
             </h2>
             <div className="w-12 sm:w-16 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full" />
             <p className="text-sm sm:text-base text-muted-foreground mt-3 sm:mt-4 max-w-2xl mx-auto px-4">
-              A selection of data analysis projects showcasing my approach to solving business problems
+              Two projects exploring customer behavior and lending decisions.
             </p>
           </div>
 
@@ -104,6 +85,7 @@ const Projects = () => {
                       {project.github && (
                         <a
                           href={project.github}
+                          aria-label="View customer segmentation code on GitHub"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="p-2 sm:p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"
@@ -114,6 +96,7 @@ const Projects = () => {
                       {project.live && (
                         <a
                           href={project.live}
+                          aria-label="Open the customer segmentation dashboard"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="p-2 sm:p-2 rounded-lg hover:bg-secondary transition-colors touch-manipulation"

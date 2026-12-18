@@ -7,7 +7,7 @@ const Contact = () => {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/HAMASIRVI', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/ganesh-sirvi/', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:Ganeshsirvi600@gmail.com', label: 'Email' },
+    { icon: Mail, href: 'mailto:ganeshsirvi600@gmail.com', label: 'Email' },
   ];
 
   return (
@@ -20,7 +20,7 @@ const Contact = () => {
             </h2>
             <div className="w-12 sm:w-16 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full" />
             <p className="text-sm sm:text-base text-muted-foreground mt-3 sm:mt-4 max-w-xl mx-auto px-4">
-              Currently seeking data analytics internship opportunities. Feel free to reach out or connect!
+              I’m looking for entry-level roles in data analytics, business intelligence and reporting. You can reach me at <a href="mailto:ganeshsirvi600@gmail.com">ganeshsirvi600@gmail.com</a>.
             </p>
           </div>
 
@@ -68,14 +68,14 @@ const Contact = () => {
                 size="lg" 
                 className="w-full sm:w-auto rounded-full px-6 sm:px-8 py-5 sm:py-6 bg-teal-500 hover:bg-teal-600 text-white border-none transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm sm:text-base touch-manipulation"
               >
-                Connect
+                Send Message
               </Button>
             </form>
 
             {/* Social Links with Tooltip Animation */}
             <div className="pt-6 sm:pt-8 border-t border-border">
               <p className="text-xs sm:text-sm text-muted-foreground mb-3 sm:mb-4">
-                Or connect with me on social media
+                Or connect with me directly
               </p>
               <div className="flex justify-center gap-5 sm:gap-6">
                 {socialLinks.map((link) => (

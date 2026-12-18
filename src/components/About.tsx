@@ -2,32 +2,20 @@ import { Briefcase, GraduationCap, FolderOpen } from 'lucide-react';
 import profileImg from '@/assets/profile.jpg';
 
 const About = () => {
-  // Calculate age from DOB
-  const calculateAge = () => {
-    const dob = new Date(2004, 3, 3); // April 3, 2004 (month is 0-indexed)
-    const today = new Date();
-    let age = today.getFullYear() - dob.getFullYear();
-    const monthDiff = today.getMonth() - dob.getMonth();
-    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dob.getDate())) {
-      age--;
-    }
-    return age;
-  };
-
   const stats = [
     {
       icon: Briefcase,
-      value: '2 Yrs',
-      label: 'Projects + Internship',
+      value: '1',
+      label: 'Internship',
     },
     {
       icon: GraduationCap,
-      value: "Bachelor's",
-      label: 'Degree',
+      value: 'B.Tech',
+      label: '2026',
     },
     {
       icon: FolderOpen,
-      value: '5+',
+      value: '2',
       label: 'Projects',
     },
   ];
@@ -53,9 +41,9 @@ const About = () => {
                         />
                       </div>
                       <h3 className="text-base sm:text-lg font-semibold text-foreground mb-0.5">Ganesh Sirvi</h3>
-                      <p className="text-xs text-muted-foreground mb-1.5">{calculateAge()} years old</p>
-                      <p className="text-sm font-medium text-primary mb-0.5">Analytics</p>
-                      <p className="text-[10px] sm:text-[11px] text-muted-foreground">Data • Insights • Decision-Making</p>
+                      <p className="text-xs text-muted-foreground mb-1.5">Hyderabad, Telangana</p>
+                      <p className="text-sm font-medium text-primary mb-0.5">Data Analytics</p>
+                      <p className="text-[10px] sm:text-[11px] text-muted-foreground">Business Intelligence • Reporting</p>
                     </div>
                   </div>
                 </div>
@@ -71,19 +59,23 @@ const About = () => {
               <div>
                 <span className="text-xs sm:text-sm font-medium text-primary uppercase tracking-wider">About Me</span>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mt-2 mb-4 sm:mb-6 leading-tight">
-                  Passionate about transforming data into insights
+                  How I work with data
                 </h2>
               </div>
 
               <div className="space-y-3 sm:space-y-4">
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-                  I'm a data analytics student who enjoys working with real datasets and turning messy information into clear, usable insights. I like understanding how data connects to actual business decisions, not just charts on a screen.
+                  I graduated from Swami Vivekananda Institute of Technology, Hyderabad, with a B.Tech in Computer Science and Engineering and a specialization in IoT (2022–2026).
                 </p>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  Through hands-on projects and an internship, I've worked with Python, SQL, Excel, and Power BI to clean data, explore patterns, and build dashboards that tell a simple story. I'm especially interested in customer analytics and practical BI use cases.
+                  My customer analytics project started with a question. Which regular customers had stopped buying recently? I grouped customers by when they last ordered, how often they bought and how much they spent. That made it easier to see who might respond to a follow-up offer.
                 </p>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  Right now, I'm focused on learning, building projects, and growing as an entry-level analytics professional.
+                  <strong>Certifications and training</strong><br />
+                  SQL (Basic) · HackerRank<br />
+                  GenAI-Powered Data Analytics Job Simulation · Tata via Forage<br />
+                  Python Bootcamp · LetsUpgrade<br />
+                  Artificial Intelligence Fundamentals · IBM SkillsBuild
                 </p>
               </div>
 

@@ -20,7 +20,7 @@ const Experience = () => {
             Work Experience
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto px-4">
-            Hands-on experience in data analytics through internships and real-world projects.
+            Preparing regional-language datasets for AI research.
           </p>
         </div>
 
@@ -35,7 +35,7 @@ const Experience = () => {
               <div className="flex flex-col gap-3 sm:gap-4 mb-4 sm:mb-6">
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-foreground group-hover:text-primary transition-colors duration-300">
-                    AI Research Intern – Multilingual Language Model Development
+                    AI Research Intern
                   </h3>
                   <p className="text-base sm:text-lg text-primary font-medium mt-1">
                     Swecha Telangana
@@ -61,43 +61,19 @@ const Experience = () => {
                 <li className="flex gap-2 sm:gap-3">
                   <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
                   <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Collected and curated multilingual textual datasets (Telugu and other regional languages) to support training of a Large Language Model (LLM).
+                    Collected Telugu and other regional-language stories for a multilingual language model project.
                   </p>
                 </li>
                 <li className="flex gap-2 sm:gap-3">
                   <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
                   <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Structured, cleaned, and standardized story-based linguistic data for model training and evaluation.
+                    Cleaned and standardized the text, checking formatting, language accuracy and context before the team used it for training and evaluation.
                   </p>
                 </li>
                 <li className="flex gap-2 sm:gap-3">
                   <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
                   <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Contributed to the development of a native-language AI model capable of generating responses in regional Indian languages.
-                  </p>
-                </li>
-                <li className="flex gap-2 sm:gap-3">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
-                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Ensured linguistic accuracy, contextual consistency, and proper formatting of dataset inputs.
-                  </p>
-                </li>
-                <li className="flex gap-2 sm:gap-3">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
-                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Collaborated with cross-functional AI research teams to improve dataset quality and language representation.
-                  </p>
-                </li>
-                <li className="flex gap-2 sm:gap-3">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
-                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Assisted in organizing large-scale text corpora for supervised learning workflows.
-                  </p>
-                </li>
-                <li className="flex gap-2 sm:gap-3">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 sm:w-2 sm:h-2 mt-2 rounded-full bg-primary" />
-                  <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                    Supported regional language preservation through AI-driven NLP initiatives.
+                    Worked with the research team to organize the stories into consistent datasets and resolve quality issues.
                   </p>
                 </li>
               </ul>
