@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Customer segmentation · Retail analytics by Ganesh Sirvi</title>
+    <meta
+      name="description"
+      content="Explore online retail sales, customer loyalty and RFM segments across 37 markets in an interactive analysis by Ganesh Sirvi."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234250dd'/%3E%3Cpath stroke='white' stroke-width='4' d='M9 23v-7m7 7V7m7 16V12'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a href="#overview" class="brand"
+          ><svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#494adf" />
+            <path
+              stroke="white"
+              stroke-linecap="round"
+              stroke-width="4.5"
+              d="M10 25V15m8 10V9m8 16v-6"
+            /></svg
+          >Retail Analytics</a
+        >
+        <nav>
+          <a href="#overview">Overview</a><a href="#segments">Segments</a
+          ><a href="#sales">Products &amp; markets</a>
+        </nav>
+        <div class="row actions">
+          <button id="method"><span data-icon="book"></span>Methodology</button
+          ><a
+            class="author"
+            href="https://ganesh-sirvi-portfolio.netlify.app/"
+            target="_blank"
+            rel="noopener"
+            ><b>GS</b> <span>Ganesh Sirvi</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="overview">
+      <div class="row top">
+        <div>
+          <h1>Customer segmentation</h1>
+          <div class="sub">
+            <span data-icon="date"></span>1 Dec 2010 – 9 Dec 2011 <i></i> Online
+            retail · GBP
+          </div>
+        </div>
+        <div class="row tools">
+          <label class="market"
+            ><span data-icon="globe"></span
+            ><select aria-label="Filter by market" id="market">
+              <option>All markets</option>
+              <option>United Kingdom</option>
+              <option>Outside the UK</option></select
+            ><span data-icon="down"></span></label
+          ><button id="export" class="primary">
+            <span data-icon="export"></span>Export CSV
+          </button>
+        </div>
+      </div>
+      <div class="metrics" id="metrics" aria-live="polite"></div>
+      <div class="panels">
+        <section>
+          <div class="row heading">
+            <h2>Monthly performance</h2>
+            <div class="tabs" id="metric">
+              <button>Net sales</button><button>Orders</button
+              ><button>Buyers</button>
+            </div>
+          </div>
+          <div id="trend"></div>
+          <div class="note" id="peak"></div>
+          <details class="numbers">
+            <summary>Monthly figures</summary>
+            <div class="scroll"><table id="months"></table></div>
+          </details>
+        </section>
+        <section>
+          <div class="row heading">
+            <h2>Segment mix</h2>
+            <div class="tabs" id="mix">
+              <button>Buyers</button><button>Gross sales</button>
+            </div>
+          </div>
+          <div id="donut"></div>
+          <div class="note" id="takeaway"></div>
+        </section>
+      </div>
+      <section id="segments">
+        <div class="row heading">
+          <h2>Segment performance</h2>
+          <span class="muted">RFM scores · 3 to 12</span>
+        </div>
+        <div class="scroll"><table id="profiles"></table></div>
+        <div id="action"></div>
+      </section>
+      <div class="pair" id="sales">
+        <section>
+          <div class="row heading">
+            <h2>Top products</h2>
+            <span class="muted">Net sales</span>
+          </div>
+          <div id="products"></div>
+        </section>
+        <section>
+          <div class="row heading">
+            <h2 id="geoTitle">Top markets</h2>
+            <span class="muted">Net sales</span>
+          </div>
+          <div id="markets"></div>
+        </section>
+      </div>
+      <details class="card">
+        <summary>How do credits affect the results?</summary>
+        <p id="reconcile"></p>
+        <p>
+          Two large orders illustrate the effect. A £77,183.60 storage jar order
+          in January and a £168,469.60 paper craft order in December were fully
+          reversed within minutes. Counting purchases alone would put the paper
+          craft item first in gross sales across all markets.
+        </p>
+      </details>
+      <footer class="row">
+        <span
+          >Analysis by
+          <a href="https://ganesh-sirvi-portfolio.netlify.app/"
+            >Ganesh Sirvi</a
+          ></span
+        ><a
+          href="https://github.com/HAMASIRVI/Customer-Segmentation-Analysis"
+          target="_blank"
+          rel="noopener"
+          >View data &amp; code ↗</a
+        >
+      </footer>
+    </main>
+    <dialog id="guide" aria-labelledby="guideTitle">
+      <div class="row">
+        <h2 id="guideTitle">Methodology</h2>
+        <button aria-label="Close" id="close">✕</button>
+      </div>
+      <h3>Which sales are included?</h3>
+      <p>
+        Of 541,909 rows in Online Retail.xlsx, 135,080 lack a customer ID.
+        Excluding those and 40 rows with nonpositive prices leaves 397,884
+        purchase lines and 8,905 credit lines. Repeated lines are retained as in
+        the original notebook because the workbook has no unique line ID.
+      </p>
+      <p>
+        Gross sales sum quantity × unit price on purchase lines. Net sales
+        subtract recorded credits in the month they occurred. These totals cover
+        identified customers only and include non-product charges. Product
+        rankings use merchandise codes only. December 2011 covers nine days.
+      </p>
+      <h3>How are customers grouped?</h3>
+      <p>
+        Recency measures whole days since the last purchase as of 10 December
+        2011. Frequency counts distinct purchase invoices. Monetary value sums
+        gross spend. Each metric scores 1–4 by quartile, with more recent
+        purchases scoring higher. Ties are ranked in customer ID order, so equal
+        values can receive different scores.
+      </p>
+      <p>
+        Adding the scores gives Champions (10–12), Loyal (8–9), Needs attention
+        (5–7) and At risk (3–4). The last group indicates a low score, not
+        confirmed churn. These are descriptive groups, not predictions.
+      </p>
+      <h3>How do filters work?</h3>
+      <p>
+        Segments stay fixed across markets. Each filter counts purchases in the
+        selected countries only. Eight buyers purchased in two countries, so
+        country-level customer counts may overlap. A repeat buyer placed at
+        least two distinct orders in the selected market. Monthly buyers are
+        distinct within that month.
+      </p>
+      <p>
+        Segment sales use gross purchases to match the notebook. Each table row
+        shows the median days since purchase and mean orders per buyer.
+        Suggested campaigns are experiments, not measured results.
+      </p>
+      <a
+        href="https://github.com/HAMASIRVI/Customer-Segmentation-Analysis/blob/main/build_dashboard.py"
+        target="_blank"
+        rel="noopener"
+        >Review the Python analysis ↗</a
+      >
+    </dialog>
+    <noscript>Please enable JavaScript to explore this dashboard.</noscript>
+  </body>
+</html>

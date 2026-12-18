@@ -6,17 +6,17 @@ const Projects = () => {
     {
       title: 'Customer Segmentation & Sales Analytics Dashboard',
       description:
-        'I grouped 4,338 customers by purchase history. The largest group, “Needs Attention,” included 1,427 frequent buyers who hadn’t ordered recently.',
+        'I analysed 18,532 orders across 37 markets. Champions made up 29.1% of buyers but generated 76.7% of gross sales.',
       details: [
-        'Removed returns and records with missing customer IDs.',
+        'Reconciled £8.91 million in gross purchases with £611,342 in credits.',
         'Scored customers by recency, frequency and total spend (RFM).',
-        'Recommended a win-back offer for the “Needs Attention” group.',
+        'Separated one-time buyers from returning customers to suggest two retention tests.',
       ],
-      tags: ['Python', 'Pandas', 'Plotly', 'RFM'],
+      tags: ['Python', 'Pandas', 'JavaScript', 'RFM'],
       icon: BarChart3,
       color: 'primary',
       github: 'https://github.com/HAMASIRVI/Customer-Segmentation-Analysis',
-      live: 'https://rfm-analysis-dashboard-live.netlify.app/',
+      live: '/retail/',
     },
     {
       title: 'Personal Loan Offer Acceptance',
