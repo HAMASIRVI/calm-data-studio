@@ -25,7 +25,7 @@ const Hero = () => {
           <div className="text-center lg:text-left">
             <div className="animate-fade-up" style={{ animationDelay: '0.1s', opacity: 0 }}>
               <span className="inline-block px-3 sm:px-4 py-1.5 rounded-full border border-primary/30 text-primary text-xs sm:text-sm font-medium mb-6 sm:mb-8">
-                Open to Data Analyst Roles
+                Open to roles and internships
               </span>
             </div>
 
@@ -41,7 +41,7 @@ const Hero = () => {
               className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 sm:mb-10 max-w-lg mx-auto lg:mx-0 leading-relaxed animate-fade-up"
               style={{ animationDelay: '0.3s', opacity: 0 }}
             >
-              I’m a 2026 B.Tech graduate based in Hyderabad. I use SQL, Python, Excel and Power BI to clean data, explore buying patterns and build reports.
+              I’m a 2026 computer science graduate based in Hyderabad. I build dashboards and test predictive models to understand how customers shop and respond to offers.
             </p>
 
             <div className="animate-fade-up flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4 sm:gap-6" style={{ animationDelay: '0.4s', opacity: 0 }}>
@@ -77,11 +77,11 @@ const Hero = () => {
 
           {/* Right Column - Analytics Cards */}
           <div className="hidden lg:flex flex-col gap-4 animate-fade-up" style={{ animationDelay: '0.5s', opacity: 0 }}>
-            {/* Analytics Focus Card */}
+            {/* Areas of Focus Card */}
             <div className="bg-card rounded-2xl p-6 shadow-soft border border-border">
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                <span className="text-sm font-medium text-foreground">Analytics Focus</span>
+                <span className="text-sm font-medium text-foreground">Areas of Focus</span>
               </div>
 
               <div className="space-y-4">
@@ -107,7 +107,7 @@ const Hero = () => {
                   <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
                     <PieChart size={16} className="text-primary" />
                   </div>
-                  <span className="text-sm text-foreground">SQL Queries</span>
+                  <span className="text-sm text-foreground">Predictive Modeling</span>
                 </div>
               </div>
             </div>
@@ -133,13 +133,13 @@ const Hero = () => {
                   <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
                     <TrendingUp size={16} className="text-accent" />
                   </div>
-                  <span className="text-sm text-foreground">Business Intelligence Analyst</span>
+                  <span className="text-sm text-foreground">Business Analyst</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center">
                     <Brain size={16} className="text-accent" />
                   </div>
-                  <span className="text-sm text-foreground">Reporting Analyst</span>
+                  <span className="text-sm text-foreground">Data Science Intern</span>
                 </div>
               </div>
             </div>

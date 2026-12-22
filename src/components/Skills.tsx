@@ -6,7 +6,7 @@ const Skills = () => {
     { name: 'Power BI', subtitle: 'Dashboards and data visualization' },
     { name: 'Data Analysis', subtitle: 'Exploratory analysis and RFM segmentation' },
     { name: 'Jupyter Notebook', subtitle: 'Data preparation and validation' },
-    { name: 'Generative AI', subtitle: 'Prompt engineering' },
+    { name: 'Machine Learning', subtitle: 'Classification, precision and recall' },
     { name: 'Git & GitHub', subtitle: 'Version control' },
   ];
 
@@ -18,7 +18,7 @@ const Skills = () => {
             <div className="flex items-center gap-2 sm:gap-3 mb-4 justify-center sm:justify-start">
               <div className="w-6 sm:w-8 h-1 bg-primary rounded-full" />
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-foreground uppercase tracking-wide">
-                My Analytics Stack
+                Tools and Methods
               </h2>
             </div>
           </div>

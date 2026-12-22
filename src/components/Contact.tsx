@@ -20,7 +20,7 @@ const Contact = () => {
             </h2>
             <div className="w-12 sm:w-16 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full" />
             <p className="text-sm sm:text-base text-muted-foreground mt-3 sm:mt-4 max-w-xl mx-auto px-4">
-              I’m looking for entry-level roles in data analytics, business intelligence and reporting. You can reach me at <a href="mailto:ganeshsirvi600@gmail.com">ganeshsirvi600@gmail.com</a>.
+              I’m interested in entry-level data analyst and business analyst roles, as well as data science internships. You can reach me at <a href="mailto:ganeshsirvi600@gmail.com">ganeshsirvi600@gmail.com</a>.
             </p>
           </div>
 

@@ -43,7 +43,7 @@ const About = () => {
                       <h3 className="text-base sm:text-lg font-semibold text-foreground mb-0.5">Ganesh Sirvi</h3>
                       <p className="text-xs text-muted-foreground mb-1.5">Hyderabad, Telangana</p>
                       <p className="text-sm font-medium text-primary mb-0.5">Data Analytics</p>
-                      <p className="text-[10px] sm:text-[11px] text-muted-foreground">Business Intelligence • Reporting</p>
+                      <p className="text-[10px] sm:text-[11px] text-muted-foreground">Business Analysis • Machine Learning</p>
                     </div>
                   </div>
                 </div>
@@ -68,7 +68,7 @@ const About = () => {
                   I graduated from Swami Vivekananda Institute of Technology, Hyderabad, with a B.Tech in Computer Science and Engineering and a specialization in IoT (2022–2026).
                 </p>
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-                  Which regular customers had stopped buying recently? That question shaped my customer analytics project. I grouped customers by when they last ordered, how often they bought and how much they spent. That made it easier to see who might respond to a follow-up offer.
+                  For my retail dashboard, I grouped customers by when they last ordered, how often they bought and how much they spent. I used those groups to suggest retention tests. In a separate project, I compared four models to predict which customers would accept a personal loan offer.
                 </p>
               </div>
 
