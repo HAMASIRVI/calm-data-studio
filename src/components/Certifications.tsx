@@ -1,6 +1,7 @@
 import { Award } from 'lucide-react';
 
 const credentials = [
+  ['Data and Business Analytics', 'Naresh Institute of Technology'],
   ['SQL (Basic)', 'HackerRank'],
   ['GenAI-Powered Data Analytics Job Simulation', 'Tata via Forage'],
   ['Python Bootcamp', 'LetsUpgrade'],
